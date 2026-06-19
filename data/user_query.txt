@@ -1,0 +1,9 @@
+Hi DuCO-Agent,
+
+I need to get my knee operated on soon.
+
+Priya has physical therapy bills.
+
+We have Insurer1 and Insurer2.
+
+Please calculate which insurer pays first and generate pre-authorization letters.
