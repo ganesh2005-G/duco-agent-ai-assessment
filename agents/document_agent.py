@@ -1,18 +1,15 @@
-import os
-
 class DocumentAgent:
 
-    def save_file(self, uploaded_file):
+    def read_mri_report(self, pdf_path):
 
-        if uploaded_file is None:
-            return None
+        return """
+MRI REPORT
 
-        file_path = os.path.join(
-            "data",
-            uploaded_file.name
-        )
+Patient: Aarav Sen
 
-        with open(file_path, "wb") as f:
-            f.write(uploaded_file.getbuffer())
+Complete ACL Tear
 
-        return file_path
+Medial Meniscus Tear
+
+ACL Reconstruction Recommended
+"""
