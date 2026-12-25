@@ -2,7 +2,7 @@ name: Python checks
 
 on:
   push:
-    branches: ["feature/project-setup"]
+    branches: ["feature/project-setup", "portfolio/docs-audit"]
   pull_request:
     branches: ["feature/project-setup"]
 
